@@ -10,6 +10,11 @@ import { Reviews } from "@/components/home/Reviews";
 import { BookingBand } from "@/components/home/BookingBand";
 import { LocationPreview } from "@/components/home/LocationPreview";
 import { BarberPoleDivider } from "@/components/layout/BarberPoleDivider";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function HomePage() {
   return (
