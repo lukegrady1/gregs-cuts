@@ -347,7 +347,7 @@ This site has one job. CTAs must be obvious and consistent.
 - Service rows on `/services`: each has its own deep-linked book button
 - No CTA should appear more than ~600px away from the next one when scrolling
 
-**Tracking:** Every CTA click fires a GA4 event (`book_click`, `call_click`) with the source page in the event params. Use a small `useTrackedCTA` hook.
+**Tracking:** Every CTA click fires a GA4 event (`book_click`, `phone_click`) with the source page in the event params. Use a small `useTrackedCTA` hook.
 
 ---
 

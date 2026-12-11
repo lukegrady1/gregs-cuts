@@ -19,6 +19,6 @@ export function trackEvent(name: string, params: GtagEventParams = {}) {
   window.fbq?.("trackCustom", name, params);
 }
 
-export function useTrackedCTA(name: "book_click" | "call_click", source: string) {
+export function useTrackedCTA(name: "book_click" | "phone_click", source: string) {
   return () => trackEvent(name, { source });
 }
